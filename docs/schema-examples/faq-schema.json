@@ -1,0 +1,30 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is Answer Engine Optimization (AEO)?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Answer Engine Optimization (AEO) is the practice of optimizing web content to appear as direct answers in featured snippets, voice search results, knowledge panels, and People Also Ask boxes. It focuses on structuring content so search engines can easily extract and display it as a direct response to user queries."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is GEO different from SEO?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "GEO (Generative Engine Optimization) focuses on getting content cited by AI-powered search engines like Google AI Overviews, Perplexity, and ChatGPT. While traditional SEO aims to rank in search result listings, GEO aims to be referenced as a source in AI-generated answers. GEO prioritizes authority, accuracy, and citable content over keyword optimization."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What structured data should I use for AEO?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The most impactful structured data types for AEO include FAQPage schema for question-and-answer content, HowTo schema for step-by-step instructions, Speakable schema for voice search optimization, and Article schema with author information for E-E-A-T signals. All structured data should be implemented in JSON-LD format."
+      }
+    }
+  ]
+}

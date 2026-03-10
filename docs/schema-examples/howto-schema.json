@@ -1,0 +1,39 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "How to Optimize Content for Featured Snippets",
+  "description": "A step-by-step guide to optimizing your web content to appear in Google's featured snippets (Position Zero).",
+  "totalTime": "PT30M",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "name": "Identify snippet opportunities",
+      "text": "Use a keyword research tool to find queries where featured snippets currently exist. Look for question-based queries (what, how, why) in your niche where you already rank on page one.",
+      "position": 1
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Analyze the current snippet",
+      "text": "Study the format of the existing featured snippet. Determine if it is a paragraph snippet (40-60 words), a list snippet (ordered or unordered), or a table snippet. Your content should match or improve upon this format.",
+      "position": 2
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Structure your answer",
+      "text": "Place the target question as an H2 or H3 heading. Immediately follow it with a concise, direct answer in the appropriate format (paragraph, list, or table). Keep paragraph answers between 40-60 words.",
+      "position": 3
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Add supporting context",
+      "text": "After the concise answer, provide additional depth with examples, data, and explanations. This helps the page rank well overall while the concise answer targets the snippet.",
+      "position": 4
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Implement structured data",
+      "text": "Add relevant Schema.org structured data (FAQPage, HowTo) to help search engines understand your content structure. Validate your markup using Google's Rich Results Test.",
+      "position": 5
+    }
+  ]
+}
